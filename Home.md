@@ -1,1 +1,1 @@
-Welcome to the uncurl wiki!
+Welcome to the deCurl wiki!
